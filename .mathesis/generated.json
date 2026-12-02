@@ -40,9 +40,9 @@
     "manuscript/bala-a258899-totient-period-v2/sibling_checks.py": "ffe5258e8c38c33fcb7426ad289f3ada3f36f806ec5598e41fcbc524c62fe0d9",
     "manuscript/bala-a258899-totient-period-v2/siblings.tex": "34be7cf21b4ff73ad0809d7c97c5d1d87c584bf4596566357eda598e629ff9b0",
     "manuscript/bala-a258899-totient-period-v2/verify.py": "f430d8d9195afa6b45ec9e0b893e082df6e2cdcad14eabfaa2c722e0c524ee0b",
-    "paper.json": "3060702a2f8aa679d17aab323f3abbda08ccc8523a8e4034a733d560e5d5cc4c",
+    "paper.json": "031f11e69e4fdc96d48f89682c65e4a6bc94658ef46b6e7ed196dae9282365f3",
     "paper.pdf": "70e3afdcae77d68b8c794a15eaab42924a4e3348be16de369b9cf659521bcd46",
     "source.archive": "3b206e834c167c826229de1ae14676b17396a41feef79a7ff8580c36401e6743"
   },
-  "snapshot_identity": "8ff4b4d948a21b3362e0f14af7661d0fa05b1e818e47bc3abda158cae6f0dbed"
+  "snapshot_identity": "473592d969d17274fdd67f031d28a2eae249f74bd7a2e1c6c57db0fb2833012f"
 }
